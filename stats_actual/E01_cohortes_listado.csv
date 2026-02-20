@@ -1,0 +1,40 @@
+cohorte_id,cohorte_nombre,id_number,descripcion,total_miembros,fecha_creacion
+14,MODULO IV / PROGRAMA NIÑEZ Y ADOLESCENCIA JUSTICIA PENAL JUVENIL ,MODULO IV NIEZ-ADOLES,,337,2025-04-04
+16,MÓDULO V / PROGRAMA NIÑEZ Y ADOLESCENCIA JUSTICIA PENAL JUVENIL ,MODULO V NIEZ-ADOLES,,310,2025-07-10
+3,XVII PROFI/MIXTA/2021-2022,XVII PROFI / 2021-2022-MIXTA,<div class="prom-box prom-box-info">
+    <h5>XVII PROFI</h5>
+    <p><strong><span>MIXTA</span> </strong>| 11 DE NOVIEMBRE DE 2021</p>
+</div>,150,2021-12-30
+2,XVII PROFI/CENTRAL/2021-2022,XVII-PROFI-2021-2022-GT,<div class="prom-box prom-box-info">
+    <h5>XVII PROFI</h5>
+    <p><strong>CENTRAL </strong>| 11 DE NOVIEMBRE DE 2021</p>
+</div>,50,2021-12-15
+4,XVII PROFI/CHIQUIMULA/2021-2022,XVII-PROFI-2021-2022-CHQ,<div class="prom-box prom-box-info">
+    <h5>XVII PROFI</h5>
+    <p><strong>CHIQUIMULA </strong>| 11 DE NOVIEMBRE DE 2021</p>
+</div>,50,2021-12-30
+5,XVII PROFI/QUETZALTENANGO/2021-2022,XVII-PROFI-2021-2022-QTGO,<div class="prom-box prom-box-info">
+    <h5>XVII PROFI</h5>
+    <p><strong>QUETZALTENANGO</strong> | 11 DE NOVIEMBRE DE 2021</p>
+</div>,50,2021-12-30
+10,CU-045-2022,CU-045-2022,,30,2022-10-18
+12,XXII PROFINS_2023,XXII PROFINS_2023,<div class="prom-box prom-box-default">
+    <h5>XXII PROFINS</h5>
+    <p><b>MIXTA</b>|&nbsp; 2023</p>
+</div>,30,2023-02-07
+9,XXI PROFINS_2022,XXI PROFINS_2022,<div class="prom-box prom-box-default">
+    <h5>XXI PROFINS</h5>
+    <p><b>MIXTA</b>| 05 DE SEPTIEMBRE 2022</p>
+</div>,28,2022-08-31
+6,XIX PROFINS 2021-2022,XIX PROFINS_2021_2022,<div class="prom-box prom-box-default">
+    <h5>XIX PROFINS</h5>
+    <p><strong>MIXTA </strong>| JUNIO DE 2021</p>
+</div>,26,2021-12-30
+7,XX PROFINS_2022,XX PROFINS_2022,<div class="prom-box prom-box-default">
+    <h5>XX PROFINS</h5>
+    <p><b>MIXTA</b>| 08 DE JULIO 2022</p>
+</div>,23,2022-02-25
+13,XXIII PROFINS 2024,XXIII-PROFINS,<p dir="ltr" style="text-align: left;">COHORTE XXIII PROFINS 2024</p>,19,2024-01-29
+15,XXIV PROFINS 2025,XXIV PROFINS 2025,,16,2025-06-02
+8,COHORTE MONITORES  XX PROFINS,,,4,2022-03-03
+11,COHORTE MONITORES  XXI PROFINS,,,3,2022-10-27

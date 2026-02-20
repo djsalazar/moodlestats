@@ -1,0 +1,353 @@
+curso_id,curso_nombre,categoria,fecha_inicio,fecha_fin,formato,inscritos
+2,Inducción para uso y manejo de plataforma 2022,CAPACITACIÓN USO DE PLATAFORMA/PARTICIPANTE,2021-01-16,2022-01-31,topics,5
+3,Diseño de curso virtual_perfil docente,CAPACITACIÓN USO DE PLATAFORMA/DOCENTE,2025-04-28,2025-04-28,multitopic,5
+7,Aplicación Jurisdiccional de los Derechos Humanos/XVII PROFI-GT 2021-2022/10-ene-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-01-10,2023-01-31,topics,55
+8,CARTELERA VIRTUAL/XIX PROFINS/4-junio-2021,XIX PROFINS 2021-2022,2021-06-04,sin_fin,buttons,26
+9,Módulo Ciber Violencia y Ciber Crimen en contra de Mujeres, Niños, Niñas y Adolescentes/GN/FJ/PENDIENTE DE FECHA 2022,Capacitación en Género/2022,2022-01-03,sin_fin,buttons,1
+10,Cartelera Virtual /XVII PROFI 2021-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-11-11,sin_fin,buttons,54
+11,Cartelera Virtual /XVII PROFI-QTGO 2021-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-11-11,sin_fin,buttons,50
+12,Cartelera Virtual /XVII PROFI-CHQ 2021-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2021-11-11,sin_fin,buttons,50
+14,FORMATO CURSOS /FORMACION INICIAL,Miscelánea,2024-02-01,sin_fin,multitopic,0
+15,Teoría Constitucional para la defensa de los Derechos Constitucionales/XVII PROFI-GT 2021-2022/10-ene-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-01-10,sin_fin,topics,56
+16,Métodos Alternativos de Solución de Conflictos /XVII PROFI 2021-2022/GT/10-ene-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-01-10,sin_fin,topics,59
+17,Aplicación Jurisdiccional de los Derechos Humanos/XVII PROFI-QTGO 2021-2022/10-ene-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-01-10,2023-01-31,topics,51
+18,Teoría Constitucional para la defensa de los Derechos Constitucionales/XVII PROFI-QTGO 2021-2022/10-ene-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-01-10,sin_fin,topics,51
+19,Teoría Constitucional para la defensa de los Derechos Constitucionales/XVII PROFI-CHQ 2021-2022/10-ene-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-01-10,sin_fin,topics,53
+20,Aplicación Jurisdiccional de los Derechos Humanos/XVII PROFI-CHQ 2021-2022/10-ene-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-01-10,2023-01-31,topics,52
+21,Ámbito Jurisdiccional del Ramo Económico Coactivo/ XIX PROFINS 2021-2022/19-nov.-2021,XIX PROFINS 2021-2022,2021-11-19,sin_fin,topics,27
+22,Ética, Bioética, Transparencia y lucha contra la Corrupción /XVII PROFI 2021-2022/11-nov-2021,XVII PROFI /CENTRAL/ 2021-2022,2021-11-11,sin_fin,topics,156
+23,Técnicas de ortografía y redacción jurídica/XVII PROFI 2021-2022/11-nov-2021,XVII PROFI /CENTRAL/ 2021-2022,2021-11-11,sin_fin,topics,155
+24,Métodos Alternativos de Solución de Conflictos /XVII PROFI-QTGO 2021-2022/GT/10-ene-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-01-10,sin_fin,topics,55
+25,Métodos Alternativos de Solución de Conflictos /XVII PROFI-CHQ 2021-2022/10-ene-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-01-10,sin_fin,topics,56
+26,Ámbito Jurisdiccional del Derecho Civil y Procesal Civil/XIX PROFINS 2021-2022/8-nov.-2021,XIX PROFINS 2021-2022,2021-11-08,sin_fin,topics,28
+28,Imagen personal, profesional e institucional/XVII PROFI-GT 2021-2022/25-nov-2021,XVII PROFI /CENTRAL/ 2021-2022,2021-11-25,sin_fin,topics,55
+29,Inducción al uso de la Orden de Pago Electrónica (OPE)/AUX/FJ/24-ene-2022,Auxiliares Judiciales/2022,2022-01-24,sin_fin,topics,7
+30,Segunda Práctica Judicial Tutelada en Materia Civil/XIX PROFINS 2021-2022/31-ene-2022,XIX PROFINS 2021-2022,2022-01-31,2023-02-02,topics,28
+31,Gestión del Despacho Judicial/XVII PROFI-GT 2021-2022/1-feb-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-02-01,sin_fin,topics,56
+32,Formación de la Decisión Judicial/XVII PROFI-GT 2021-2022/1-feb-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-02-01,2022-01-14,topics,54
+33,El Rol del Juez de Paz en los Programas de Proyección a la Población/XVII PROFI 2020-2021/GT/QTGO/CHQ/1-feb-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-02-01,sin_fin,topics,156
+34,Gestión del Despacho Judicial/XVII PROFI-QTGO 2021-2022/1-feb-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-02-01,sin_fin,topics,51
+35,Formación de la Decisión Judicial/XVII PROFI-QTGO 2021-2022/1-feb-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-02-01,2022-01-14,topics,51
+36,Formación de la Decisión Judicial/XVII PROFI-CHQ 2021-2022/1-feb-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2021-02-01,2022-01-14,topics,52
+38,Gestión del Despacho Judicial/XVII PROFI-CHQ 2021-2022/1-feb-2022 ,XVII PROFI /CHIQUIMULA/ 2021-2022,2021-02-01,sin_fin,topics,51
+39,Taller Aplicabilidad del Procedimiento Abreviado/FJ/CHQ/1-feb-2022,Región Oriente/2022,2022-02-01,2022-02-22,topics,51
+40,Curso: Medidas de Seguridad Inmediatas por Violencia contra la Mujer y sus Efectos/FJ/AUX/31-ene-2022,Capacitación en Género/2022,2022-02-03,2022-02-26,topics,103
+41,Curso: Sistema Interamericano de Derechos Humanos y aplicación de Convencionalidad en protección de Derechos de las Mujeres/FJ/AUX/ADMIN/2-feb-2022,Capacitación en Género/2022,2022-02-02,2022-02-26,buttons,52
+43,Módulo sustantivo: el nuevo modelo de gestión y temas vinculados a ejecución penal / FJ,Funcionarios Judiciales/2022,2022-02-02,2022-02-26,topics,1
+44,FORMATO FORMACIÓN CONTINUA,Miscelánea,2022-02-01,2022-02-22,topics,0
+45,Programa: Actualización en ortografía y redacción de documentos oficiales/Admin/7-feb-2022,Administrativo y Técnico/2022,2022-02-07,2022-02-28,buttons,130
+46,Programa: Especialización en Materia de Niñez y Adolescencia en Protección y Justicia Penal Juvenil, Módulo III/FJ/29-marzo-2022,Funcionarios Judiciales/2022,2022-03-29,2022-07-18,buttons,284
+47,Curso Sistema de Gestión por Medios Electrónicos en los Juzgados de Familia/FJ/15-feb-2022,Funcionarios Judiciales/2022,2022-02-15,sin_fin,topics,72
+48,Ámbito Jurisdiccional del Derecho Civil / XVII PROFI-GT 2021-2022-15-feb-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-02-15,sin_fin,topics,55
+49,Ámbito Jurisdiccional del Derecho de Familia/ XVII PROFI-GT 2021-2022-15-feb-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-02-15,sin_fin,topics,55
+50,Ámbito Jurisdiccional del Derecho de Niñez y Adolescencia / XVII PROFI-GT 2021-2022-15-feb-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-02-15,sin_fin,topics,57
+51,Ámbito Jurisdiccional del Derecho de Familia/ XVII PROFI-CHQ 2021-2022-15-feb-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-02-15,sin_fin,topics,51
+52,Ámbito Jurisdiccional del Derecho de Familia/ XVII PROFI-QTGO 2021-2022-15-feb-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-02-15,sin_fin,topics,51
+53,Ámbito Jurisdiccional del Derecho de Niñez y Adolescencia / XVII PROFI-CHQ 2021-2022-15-feb-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-02-15,sin_fin,topics,54
+54,Ámbito Jurisdiccional del Derecho de Niñez y Adolescencia / XVII PROFI-QTGO 2021-2022-15-feb-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-02-15,sin_fin,topics,52
+55,Ámbito Jurisdiccional del Derecho Civil / XVII PROFI-CHQ 2021-2022-15-feb-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-02-15,sin_fin,topics,51
+56,Ámbito Jurisdiccional del Derecho Civil / XVII PROFI-QTGO 2021-2022-15-feb-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-02-15,sin_fin,topics,51
+57,Formación en gramática del Idioma Q’anjob’al/QTGO/23-feb-2022,Región Occidente/2022,2022-02-23,2022-03-16,buttons,8
+58,Formación en gramática del Idioma Kaqchikel/QTGO/23-feb-2022,Región Occidente/2022,2022-02-23,2022-03-16,buttons,16
+59,Taller: Aplicación Herramienta para incorporar el enfoque de Derechos Humanos y Género/FJ/4-marzo-2022,Capacitación en Género/2022,2022-02-01,2022-02-22,topics,1
+60,Aplicación Jurisdiccional del Derecho Tributario/XVII PROFI-GT 2021-2022/14-feb-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-03-14,sin_fin,topics,56
+61,Manejo de Estrés Laboral e Inteligencia Emocional/XX PROFINS-2022/08-julio-2022,XX PROFINS_2022,2022-03-07,sin_fin,topics,29
+62,Métodos Alternativos de Solución de Conflictos /XXPROFINS 2022/GT/08-julio-2022,XX PROFINS_2022,2022-07-08,sin_fin,topics,34
+63,Aplicación jurisdiccional del Derecho Laboral/XVII PROFI 2021-2022/14-marzo-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-03-14,sin_fin,topics,55
+64,Aplicación jurisdiccional del Derecho Laboral/XVII PROFI-14-marzo-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-03-14,sin_fin,topics,51
+67,Gestión Jurisdiccional de las Medidas Alternas en la Judicatura de Paz/FJ/14-marzo-2022,Funcionarios Judiciales/2022,2022-03-14,2022-05-03,buttons,122
+68,Formación en gramática del Idioma k¨iche¨/QTGO/10-03-2022,Región Occidente/2022,2022-03-10,2022-05-05,buttons,34
+69,Formación en Gramática del Idioma Q’eqchi’/CHQ/10-marzo-2022,Región Oriente/2022,2022-03-10,2022-03-31,buttons,25
+70,Aplicación jurisdiccional del Derecho Laboral/XVII PROFINS 2022/14-marzo-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-03-14,sin_fin,topics,51
+71,Aplicación Jurisdiccional del Derecho Tributario/XVII PROFI-GT 2021-2022/14-feb-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-03-14,sin_fin,topics,52
+73,Aplicación Jurisdiccional del Derecho Tributario/XVII PROFI-GT 2021-2022/14-feb-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-03-14,sin_fin,topics,52
+74,Programa de Formación Aprendizaje de Idioma Maya K’iche’ como Segunda Lengua/QTGO/21-marzo-2022,Región Occidente/2022,2022-03-21,2022-04-11,buttons,33
+75,Programa de Formación Aprendizaje de Idioma Maya Mam como Segunda Lengua/QTGO/21-marzo-2022,Región Occidente/2022,2022-03-21,2022-04-11,buttons,31
+76,Programa de Formación Aprendizaje de Idioma Maya Q’eqchi’ como Segunda Lengua/CHQ/21-marzo-2022,Región Oriente/2022,2022-03-21,2022-04-11,buttons,34
+77,Práctica Judicial Tutelada en Materia Civil/GT/XVII PROFI-2021-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-04-04,2022-05-09,buttons,54
+78,Práctica Judicial Tutelada en Materia Civil/QTGO/XVII PROFI-2021-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-04-04,2022-05-09,buttons,51
+79,Práctica Judicial Tutelada en Materia Civil/CHQ/XVII PROFI-2021-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2021-04-04,2022-05-09,buttons,51
+80,Formación Inicial para Aspirantes a Mediadores del Organismo Judicial, XXI Promoción/DMASC/EXT /25-abril-2022,Administrativo y Técnico/2022,2022-04-25,2022-05-20,buttons,61
+81,Curso: Medidas de Seguridad Inmediatas por Violencia contra la Mujer y sus efectos/FJ/AUX/ADMIN/27-abril-2022,Capacitación en Género/2022,2022-04-27,2022-05-19,buttons,52
+82,Procedimiento Jurisdiccional para Delitos Menos Graves/XVII PROFI 2020-2021/GT/10-mayo-2022,XVII PROFI /CENTRAL/ 2021-2022,2020-05-10,2020-06-12,weeks,55
+83,Curso: Aplicación jurisdiccional del Derecho Penal y Procesal Penal/XVII PROFI-2021-2022/QTGO/10-mayo-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-05-10,sin_fin,topics,52
+84,Notas Región Central,XVII PROFI /CENTRAL/ 2021-2022,2022-04-29,2023-04-29,topics,50
+85,Curso: Aplicación jurisdiccional del Derecho Ambiental/XVII PROFI-2021-2022/1-mayo-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-05-01,sin_fin,topics,56
+86,Curso: Abordaje jurisdiccional de los procesos de violencia Intrafamiliar –VIF- y violencia contra la mujer –VCM- con perspectiva de género/GT/XVII PROFI-2021-2022/3-mayo-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-03-03,sin_fin,topics,56
+88,Programa: Planificación de Proyectos /Admin/9-may-2022 NO AUTORIZADO,Administrativo y Técnico/2022,2022-05-09,sin_fin,topics,29
+89,Curso de Ciberdelincuencia,Formación Continua/2022,2022-05-05,sin_fin,onetopic,4
+90,Procedimiento Jurisdiccional para Delitos Menos Graves/XVII PROFI 2020-2021/QTGO/10-mayo-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2020-05-10,2020-06-12,weeks,51
+91,Procedimiento Jurisdiccional para Delitos Menos Graves/XVII PROFI 2020-2021/CHQ/10-mayo-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2020-05-10,2020-06-12,weeks,52
+92,Curso: Aplicación jurisdiccional del Derecho Penal y Procesal Penal/XVII PROFI-2021-2022/GT/10-mayo-2022,XVII PROFI /CENTRAL/ 2021-2022,2021-05-10,sin_fin,topics,53
+93,Curso: Aplicación jurisdiccional del Derecho Penal y Procesal Penal/XVII PROFI-2021-2022/CHQ/10-mayo-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2021-05-10,sin_fin,topics,52
+94,Programa Gestión Jurisdiccional de las Medidas Alternas en la Judicatura de Paz/FJ/CHQ/23-mayo-2022,Región Oriente/2022,2022-05-23,2022-06-13,buttons,123
+95,Programa: De Formación del Modelo de Gestión especializada para el Juzgado de Paz/FJ/9-mayo-2022/Grupo 1,Capacitación en Género/2022,2022-05-09,2022-06-11,buttons,169
+96,Programa: Técnicas de Lectura y Comprensión Eficaz/Admin-ISO/17-mayo-2022,Capacitación en Género/2022,2022-05-17,2022-06-07,buttons,51
+97,Diplomado de Especialización de Derechos Humanos de los Pueblos Indígenas/QTGO/FJ/26-mayo-2022,Región Occidente/2022,2022-05-26,2022-06-16,buttons,74
+98,Programa de Formación Inicial de los órganos especializados de Femicidio y otras Formas de Violencia Contra la Mujer del departamento de El Progreso/25-mayo-2022,Capacitación en Género/2022,2022-05-25,2022-06-15,buttons,32
+100,Curso: Aplicación Jurisdiccional del Derecho Ambiental/QTGO/XVII PROFI-2021-2022/01-junio-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-06-01,sin_fin,topics,52
+101,Curso: Aplicación jurisdiccional del Derecho Ambiental/CHQ/XVII PROFI-2021-2022/1-mayo-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2021-05-01,sin_fin,topics,52
+103,Curso: Abordaje jurisdiccional de los procesos de violencia Intrafamiliar –VIF- y violencia contra la mujer –VCM- con perspectiva de género/CHQ/XVII PROFI-2021-2022/3-mayo-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2021-03-03,sin_fin,topics,51
+104,FUNCIONAMIENTO DEL SISTEMA POLYCOM E IMPLEMENTACIÓN DEL PROTOCOLO OPERATIVO PARA LA REALIZACIÓN DE AUDIENCIAS VIRTUALES/AUX/27-junio-2022,Cursos Mixtos_2022,2022-06-27,2022-07-05,topics,1
+105,Curso: Abordaje jurisdiccional de los procesos de violencia Intrafamiliar –VIF- y violencia contra la mujer –VCM- con perspectiva de género/QTGO/XVII PROFI-2021-2022/3-mayo-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2021-03-03,sin_fin,topics,51
+107,Práctica Judicial Tutelada, Área Penal/GT/XVII PROFI-2021-2022/13-junio-2022,XVII PROFI /CENTRAL/ 2021-2022,2022-06-13,sin_fin,topics,53
+108,Práctica Judicial Tutelada, Área Penal/QTGO/XVII PROFI-2021-2022,XVII PROFI /QUETZALTENANGO/ 2021-2022,2022-06-13,sin_fin,topics,52
+109,Práctica Judicial Tutelada, Área Penal/CHQ/XVII PROFI-2021-2022,XVII PROFI /CHIQUIMULA/ 2021-2022,2022-06-13,sin_fin,topics,51
+113,FUNCIONAMIENTO DEL SISTEMA POLYCOM E IMPLEMENTACIÓN DEL PROTOCOLO OPERATIVO PARA LA REALIZACIÓN DE AUDIENCIAS VIRTUALES/FJ/27-junio-2022,Cursos Mixtos_2022,2022-06-27,2022-07-11,topics,1
+114,Programa: Módulo Interactivo Nuevo Modelo de Gestión Jurisdiccional en Materia de Ejecución Penal/FJ/AUX/ADMIN/21-julio-2022,Auxiliares Judiciales/2022,2022-07-21,2022-08-11,topics,1
+115,Imagen Personal, Profesional e Institucional/XX PROFINS/08-julio-2022,XX PROFINS_2022,2021-07-08,sin_fin,topics,28
+116,Capacitación para uso y manejo de plataforma virtual/Perfil Participante/FORMACION INICIAL,XXII PROFINS_2023,2023-03-03,2023-03-06,topics,36
+117,Cartelera Virtual/XX PROFINS 2022,XX PROFINS_2022,2022-07-09,sin_fin,topics,27
+118,Curso: Igualdad Real de las Mujeres desde el Marco Constitucional Guatemalteco/FJ/AUX/ADMIN/14-julio-2022,Capacitación en Género/2022,2022-07-14,2022-07-30,buttons,43
+119,Funcionamiento de POLYCOM y Protocolo Operativo para Audiencias Virtuales/FJ/AUX/25-julio-2022,Cursos Mixtos_2022,2022-07-25,2022-08-01,topics,1
+120,Curso: Introductorio al Sistema de Gestión de Calidad ISO: 9001:2015/Admin/18-jul-2022,Administrativo y Técnico/2022,2022-07-18,2022-08-22,topics,27
+121,Módulo I del programa "Oralidad procesal y conducción de audiencias en materia penal" "EL CONTROL DEL JUEZ/A SOBRE EL CONFLICTO PENAL Y PRÁCTICAS JUDICIALES DE LA ORALIDAD"/FJ/24-agto.-2022,Funcionarios Judiciales/2022,2022-07-14,2022-09-01,topics,51
+122,Seminario:  Prevención, Atención y Sanción Legal de la Discriminación Racial/CHQ/FJ/AUX/ADMIN/20-julio-2022,Región Oriente/2022,2022-07-20,2022-08-10,topics,54
+123,Ética, Bioética, Transparencia y Lucha contra la Corrupción / XX PROFINS/25-julio-2022,XX PROFINS_2022,2022-07-25,sin_fin,topics,29
+124,Multiculturalidad y Derechos Humanos de los Pueblos Indígenas/XX PROFINS/2022,XX PROFINS_2022,2021-07-25,2022-08-14,topics,29
+125,Aplicación Jurisdiccional de los Derechos Humanos/XX PROFINS 2022/25-julio-2022,XX PROFINS_2022,2021-07-25,sin_fin,topics,28
+126,Programa: De Formación del Modelo de Gestión Especializada para el Juzgado de Paz/FJ/AUX/25-julio-2022/Grupo 2,Capacitación en Género/2022,2022-07-25,2022-09-28,buttons,212
+127,Formación de Enseñanza del Idioma Maya Kaqchikel/QTGO/FJ/Aux/Admin/25-julio-2022,Región Occidente/2022,2022-07-25,2022-11-07,buttons,34
+128,Curso: Acceso a la Justicia y Atención a las Víctimas del Delito de Trata de Personas/FJ/26-julio-2022,Capacitación en Género/2022,2022-07-26,2022-08-26,buttons,53
+129,Actualización en Ortografía y Redacción en el Ámbito Judicial/CHQ/Aux/Admin/02-agto-22,Región Oriente/2022,2022-08-02,2022-08-23,buttons,75
+130,Curso: Identidad y Derechos Humanos del Pueblo Garífuna y Afrodescendientes/CHQ/FJ/AUX/ADMIN/10-agto-22,Región Oriente/2022,2022-08-10,2022-09-07,buttons,66
+131,Programa Gestión Jurisdiccional de las Medidas Alternas en la Judicatura de Paz/FJ/QTGO/10-agto.-2022,Región Occidente/2022,2022-08-10,2022-08-31,buttons,117
+132,Ámbito Jurisdiccional del Derecho Mercantil/XX PROFINS 2022/15-agto.-2022,XX PROFINS_2022,2022-08-15,2022-09-04,topics,29
+133,Función del Control de Constitucionalidad / XX PROFINS/15-agto.-2022,XX PROFINS_2022,2022-08-15,2022-09-04,topics,29
+135,Programa de Formación Especializada en Derechos Humanos y Violencia Intrafamiliar/FJ/AUX/SAI/MAIMI/10-agto.-2022,Capacitación en Género/2022,2022-08-10,2022-08-31,buttons,28
+137,Programa: Especialización en Materia de Niñez y Adolescentes en Protección y Justicia Penal Juvenil -Módulo II-/FJ/23-agto.-2022,Funcionarios Judiciales/2022,2022-08-22,sin_fin,buttons,134
+138,Ámbito Jurisdiccional del Derecho Civil y Procesal Civil/11-agto.-2022,XX PROFINS_2022,2021-08-15,sin_fin,topics,28
+139,Curso: Servicio Nacional de Facilitadores Judiciales y Reporte Estadístico de Facilitadores Judiciales y Jueces de Paz/FJ/16-agto.-2022,Auxiliares Judiciales/2022,2022-08-16,sin_fin,topics,2
+140,Funcionamiento de POLYCOM y Protocolo Operativo para Audiencias Virtuales/FJ/AUX/29-agto.-2022,Cursos Mixtos_2022,2022-08-29,sin_fin,topics,0
+141,Ámbito Jurisdiccional del Ramo de Niñez y Adolescencia en Protección/XX PROFINS 2022/05-sept.-2022,XX PROFINS_2022,2022-09-05,2022-09-25,topics,30
+142,Ámbito Jurisdiccional del Derecho Laboral/XX PROFINS 2022/05-sept-2022,XX PROFINS_2022,2022-09-05,2022-09-25,topics,31
+145,Ámbito Jurisdiccional de Derecho de Familia/XX PROFINS 2022/05-sept.-2022,XX PROFINS_2022,2022-09-05,sin_fin,topics,28
+146,Práctica Judicial Tutelada en Materia Civil XXI PROFINS/06-sept.-2022,XXI PROFINS_2022,2022-09-06,2022-10-06,topics,33
+152,Programa: Construcción de la Idoneidad de la Sanción con Orientación a la Reinserción Social/Admin./27-sept-2018,Capacitaciones/2018,2018-09-17,sin_fin,topics,0
+154,Programa: Oralidad Procesal y Conducción de Audiencias en Materia Penal/FJ/14-sept-2022,Funcionarios Judiciales/2022,2022-09-14,2022-10-28,topics,36
+159,Ámbito Jurisdiccional del Ramo Económico Coactivo/ XX PROFINS 2022/26-sept.-2022,XX PROFINS_2022,2022-09-26,sin_fin,topics,28
+160,Ámbito Jurisdiccional del Juicio de Cuentas/XX PROFINS-2022/26-sept.-2022,XX PROFINS_2022,2022-09-26,sin_fin,topics,29
+161,Capacitación para uso y manejo de Plataforma Virtual/Perfil Participante/FORMACION INICIAL,XXI PROFINS_2022,2022-09-29,2022-09-29,topics,33
+162,Curso: Acceso de las Mujeres a la Justicia en el Marco del Sistema Universal y Regional de Derechos Humanos/FJ/AUX/ADMIN/03-oct.-2022,Capacitación en Género/2022,2022-10-03,2022-10-24,buttons,54
+163,Programa: Valoración de la Prueba Científica de ADN en los Procesos Judiciales/FJ/04-oct.-2022,Funcionarios Judiciales/2022,2022-10-04,2022-11-22,onetopic,3
+164,CARTELERA VIRTUAL/XXI PROFINS 2022-2023,XXI PROFINS_2022,2022-10-05,2023-10-05,buttons,32
+165,Práctica Judicial Tutelada en Materia Penal XXI PROFINS-2022/21-oct.-2022,XXI PROFINS_2022,2022-10-21,sin_fin,topics,33
+166,Práctica Judicial Tutelada en Materia Civil XX PROFINS 2022-21-oct.-2022,XX PROFINS_2022,2022-10-21,sin_fin,topics,28
+167,Aplicación Jurisdiccional de los Derechos Humanos/XXI PROFINS 2022/11-nov.-2022,XXI PROFINS_2022,2022-11-11,sin_fin,topics,33
+168,Oratoria Forense/XX PROFINS 2022 / 7-nov.-2022,XX PROFINS_2022,2022-11-07,sin_fin,topics,28
+169,Programa de Formación Especializada en Delitos de Femicidio y otras Formas de Violencia contra la Mujer y Violencia Sexual/FJ/GN/02-nov.-2022,Capacitación en Género/2022,2022-11-02,2022-11-23,buttons,59
+170,Ámbito Jurisdiccional del Derecho Civil y Procesal Civil/XXI PROFINS/11-nov.-2022,XXI PROFINS_2022,2022-11-11,sin_fin,topics,29
+171,Función del Control de Constitucionalidad / XXI PROFINS 2022/11-nov.-2022,XXI PROFINS_2022,2022-11-11,2022-12-01,topics,33
+173,Aplicación jurisdiccional del Derecho Penal y Procesal Penal/XX PROFINS 2022-2023/21-nov.-2022,XX PROFINS_2022,2022-11-21,sin_fin,topics,29
+174,Leyes Penales Especiales/XX PROFINS 2022-2023 / 21-nov.-2022,XX PROFINS_2022,2022-11-21,2022-12-18,topics,28
+175,Proceso de Ejecución Penal/XX PROFINS 2022-2023/21-nov.-2022,XX PROFINS_2022,2022-11-21,2022-12-18,topics,28
+176,Ámbito Jurisdiccional del Derecho Mercantil y Formación de la Decisión Judicial/XXI PROFINS 2022/05-dic.-2022,XXI PROFINS_2022,2022-12-05,2022-12-30,topics,33
+177,Ámbito Jurisdiccional del Derecho de Niñez y Adolescencia en Protección y Formación de la Decisión Judicial/XXI PROFINS 2022/05-dic.-2022,XXI PROFINS_2022,2021-12-05,2022-12-30,topics,32
+178,Formación de la Decisión Judicial/ XXI PROFINS 2022/05-dic.-2022,XXI PROFINS_2022,2022-12-05,2022-12-30,topics,32
+179,4ta. Ronda de Reuniones Trimestrales SNFJ/FJ/ 6-dic.-2022/ CENTRAL,Funcionarios Judiciales/2022,2022-12-06,2023-01-31,topics,69
+180,Práctica Judicial Tutelada en Materia Penal XX PROFINS-2022/08-dic.-2022,XX PROFINS_2022,2022-12-08,2023-03-16,topics,34
+181,4ta. Ronda de Reuniones Trimestrales SNFJ/FJ/ 8-dic.-2022/ SUR ORIENTE,Funcionarios Judiciales/2022,2022-12-08,2023-02-02,topics,44
+182,4ta. Ronda de Reuniones Trimestrales SNFJ/FJ/ 13-dic.-2022/ NORTE Y NORORIENTE,Funcionarios Judiciales/2022,2022-12-13,2023-01-03,topics,54
+183,4ta. Ronda de Reuniones Trimestrales SNFJ/FJ/ 15-dic.-2022/ NOR OCCIDENTE,Funcionarios Judiciales/2022,2022-12-15,2023-01-03,topics,67
+184,4ta. Ronda de Reuniones Trimestrales SNFJ/FJ/15-dic.-2022 / SUR OCCIDENTE,Funcionarios Judiciales/2022,2022-12-15,2023-01-31,topics,51
+185,Ámbito Jurisdiccional del Derecho de Familia y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/03-ene.-2023,XXI PROFINS_2022,2023-01-03,sin_fin,topics,32
+186,Multiculturalidad y Derechos Humanos de los Pueblos Indígenas y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/03-ene.-2023,XXI PROFINS_2022,2023-01-03,sin_fin,topics,33
+187,Ética, Bioética, Transparencia y Lucha contra la Corrupción / XXI PROFINS 2022-2023/03-ene.-2022,XXI PROFINS_2022,2022-01-03,sin_fin,topics,30
+188,Aplicación jurisdiccional del Derecho Ambiental y el Patrimonio Cultural/XX PROFINS 2022-2023/09-ene.-2023,XX PROFINS_2022,2023-01-03,sin_fin,topics,29
+189,Ámbito Jurisdiccional del Ramo Tributario/XX PROFINS 2022-2023/09-ene.2023,XX PROFINS_2022,2023-01-09,2023-01-22,topics,30
+190,Ámbito Jurisdiccional de Aplicación contra el Femicidio y otras Formas de Violencia contra la Mujer/XX PROFINS 2022-2023/09-ene.-2023,XX PROFINS_2022,2023-01-09,sin_fin,topics,29
+191,Ámbito Jurisdiccional del Ramo de Adolescentes en Conflicto con la Ley Penal/XX PROFINS 2022-2023/23-ene-2023,XX PROFINS_2022,2023-01-23,sin_fin,topics,28
+192,Ámbito Jurisdiccional de aplicación de la Ley contra la Violencia Sexual, Explotación y Trata de Personas/XX PROFINS 2022-2023/23-ene-2023,XX PROFINS_2022,2023-01-23,sin_fin,topics,29
+193,Formación de la Decisión Judicial/XX PROFINS 2022-2023/23-ene-2023,XX PROFINS_2022,2023-01-23,2023-02-12,topics,28
+194,Métodos Alternativos de Solución de Conflictos y Formación de la Decisión Judicial /XXI PROFINS 2022/GT/30-ene-2023,XXI PROFINS_2022,2023-01-30,2023-02-19,topics,36
+195,Ámbito Jurisdiccional del Derecho Económico Coactivo y Formación de la Decisión Judicial/ XX PROFINS 2022/30-ene-2023,XXI PROFINS_2022,2022-01-30,2023-02-19,topics,32
+196,Ámbito Jurisdiccional del Derecho Laboral Formación de la Decisión Judicial/XXI PROFINS 2022-2023/30-ene-2023,XXI PROFINS_2022,2023-01-30,2023-02-19,topics,33
+197,Ámbito Jurisdiccional del Juicio de Cuentas y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/20-feb-2023,XXI PROFINS_2022,2023-02-20,2023-03-12,topics,32
+198,Oratoria Forense y Formación de la Decisión Judicial/XXI PROFINS 2022-2023 /20-feb-2023,XXI PROFINS_2022,2023-02-20,2023-03-12,topics,32
+199,Ámbito Jurisdiccional del Derecho Civil y Procesal Civil y Formación de la Decisión Judicial/XXII PROFINS/03-marzo-2023,XXII PROFINS_2023,2023-03-03,2023-04-02,topics,32
+200,Ámbito Jurisdiccional del Derecho Mercantil y Formación de la Decisión Judicial/XXII PROFINS 2023/03-MARZO-2023,XXII PROFINS_2023,2023-03-03,2023-03-28,topics,35
+201,Ámbito Jurisdiccional del Juicio de Cuentas y Formación de la Decisión Judicial/XXII PROFINS 2023/03-MARZO-2023,XXII PROFINS_2023,2023-03-03,2023-04-02,topics,33
+202,Ámbito Jurisdiccional del Derecho Económico Coactivo y Formación de la Decisión Judicial/ XXII PROFINS 2023/03-MARZO-2023,XXII PROFINS_2023,2023-03-03,2023-04-02,topics,34
+203,CARTELERA VIRTUAL/XXII PROFINS 2023/03-MARZO-2023,XXII PROFINS_2023,2023-03-03,2024-03-02,buttons,32
+204,Aplicación Jurisdiccional de los Derechos Humanos y Formación de la Decisión Judicial/XXII PROFINS 2023/04-MARZO-2023,XXII PROFINS_2023,2023-03-04,2023-04-01,topics,33
+205,Función del Control de Constitucionalidad / XXII PROFINS 2023/04-MARZO-2023,XXII PROFINS_2023,2023-03-04,2023-04-01,topics,34
+206,Ámbito Jurisdiccional del Derecho Penal y Procesal Penal y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/13-marzo-2023,XXI PROFINS_2022,2023-03-13,2023-04-09,topics,30
+207,Ámbito Jurisdiccional de Femicidio y otras formas de Violencia contra la Mujer y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/13-MARZO-2023,XXI PROFINS_2022,2023-03-13,2023-04-09,topics,32
+209,Ámbito Jurisdiccional de Aplicación de la Ley contra la Violencia Sexual, Explotación, Trata de personas y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/13-MARZO-2023,XXI PROFINS_2022,2023-03-13,2023-04-09,topics,29
+210,Ámbito Jurisdiccional del Derecho de Adolescentes en Conflicto con la Ley Penal y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/10-abril-2023,XXI PROFINS_2022,2023-04-04,2023-04-30,topics,29
+211,Leyes Penales especiales y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/10-abril-2023,XXI PROFINS_2022,2023-04-10,2023-04-30,topics,29
+212,Proceso de Ejecución Penal y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/10-abril-2023,XXI PROFINS_2022,2023-04-10,2023-04-30,topics,29
+214,Taller: Oratoria Forense y Manejo de Audiencias/QTGO/FJ/12-04-2023,Región Occidente/2023,2023-04-12,sin_fin,topics,2
+216,Formación en gramática del Idioma Mam/QTGO/10-04-2023,Región Occidente/2023,2023-04-10,sin_fin,topics,22
+217,Ética, Bioética, Transparencia y Lucha contra la Corrupción y Formación de la Decisión Judicial/ XXII PROFINS 2023/09-abr.-2023,XXII PROFINS_2023,2023-04-09,2023-05-07,topics,32
+218,Taller: Formación de la Decisión Judicial/ XXII PROFINS 2023/ 9-abr-2023,XXII PROFINS_2023,2023-04-09,2023-05-07,topics,31
+219,Ámbito Jurisdiccional del Derecho Laboral y Formación de la Decisión Judicial/XXII PROFINS 2023/09-abr-2023,XXII PROFINS_2023,2023-04-09,2023-05-07,topics,33
+220,Ámbito Jurisdiccional del Derecho de Familia y Formación de la Decisión Judicial/XXII PROFINS 2023/09-abr-2023,XXII PROFINS_2023,2023-04-09,2023-05-07,topics,31
+221,Programa de Formación del Modelo de Gestión Especializada para el Juzgado de Paz/GN/09-may-2023,Capacitación en Género/2023,2023-05-09,2023-07-11,buttons,130
+222,Ámbito Jurisdiccional del Derecho de Niñez y Adolescencia en Protección y Formación de la  Decisión Judicial/XXII PROFINS 2023/08-May.-2023,XXII PROFINS_2023,2023-05-08,2023-06-04,topics,31
+223,Métodos Alternativos de Solución de Conflictos y Formación de la Desición Judicial /XXII PROFINS 2023/GT/08-MAY-2023,XXII PROFINS_2023,2023-05-08,2023-06-04,topics,33
+224,Ámbito Jurisdiccional del Derecho Penal y Procesal Penal y Formación de la Decisión Judicial/XXII PROFINS 2023/08-mayo,XXII PROFINS_2023,2023-05-08,2023-06-18,topics,34
+225,Programa de Formación de Aprendizaje del Idioma Maya como Segunda Lengua Q’eqchi’/CHQ/02-mayo-2023,Región Oriente/2023,2023-05-02,2023-07-24,buttons,19
+226,Aplicación Jurisdiccional del Derecho Ambiental y el Patrimonio Cultural y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/01-MAY.-2023 ,XXI PROFINS_2022,2023-05-01,2023-05-14,topics,30
+227,Ámbito JurisÁmbito Jurisdiccional del Derecho Tributario y Formación de la Decisión Judicial/XXI PROFINS 2022-2023/01-may.2023,XXI PROFINS_2022,2023-05-01,2023-05-14,topics,30
+228, Programa de Formacion  de Aprendizaje de Idioma Maya como segunda Lengua  K’iche’,Región Occidente/2023,2023-05-02,2023-07-24,topics,23
+229,Multiculturalidad y Derechos Humanos de los Pueblos Indígenas y Formación de la Decisión Judicial/XXII PROFINS 2023/08-may.-2023,XXII PROFINS_2023,2023-05-08,2023-06-04,topics,33
+230,Imagen Personal y Profesional e Institucional del juez o jueza/FORMACION INICIAL 2023,XXII PROFINS_2023,2023-05-15,sin_fin,topics,33
+231,Ámbito Jurisdiccional de Femicidio y otras formas de Violencia contra la Mujer y Formación de la Decisión Judicial/XXII PROFINS 2023/08-MAYO-2023,XXII PROFINS_2023,2023-05-08,2023-06-18,topics,33
+232,Taller Manejo del estrés Laboral/XXII PROFINS/15-MAYO-2023,XXII PROFINS_2023,2023-05-10,2023-05-21,topics,33
+233,Programa: Especialización en Materia de Niñez y Adolescencia en Protección y Justicia Penal Juvenil, Módulo III/FJ/16-05-2023,Funcionarios Judiciales/2023,2023-05-16,sin_fin,buttons,117
+235,Formador de Formadores 2023,FORMADORES 2023,2023-05-15,sin_fin,topics,46
+236,Curso: Proceso Electoral y Delitos Electorales/FJ/29-mayo-2023,Funcionarios Judiciales/2023,2023-05-29,2023-06-25,buttons,554
+237,Ámbito Jurisdiccional del Derecho de Adolescentes en Conflicto con la Ley Penal y Formación de la Decisión Judicial/XXII PROFINS/05-JUN-2023,XXII PROFINS_2023,2023-06-05,2023-07-02,topics,31
+238,Proceso de Ejecución Penal y Formación de la Decisión Judicial/XXII PROFINS/05-JUN-2023,XXII PROFINS_2023,2023-06-05,2023-07-02,topics,31
+239,Ámbito Jurisdiccional de Aplicación de la Ley contra la Violencia Sexual, Explotación, Trata de personas y Formación de la Decisión Judicial/XXII PROFINS/05-JUNIO-2023,XXII PROFINS_2023,2023-06-05,2023-07-02,topics,31
+240,Aplicación Jurisdiccional del Derecho Ambiental y el Patrimonio Cultural y Formación de la Decisión Judicial/XXII PROFINS/05-JUN-2023,XXII PROFINS_2023,2023-06-05,2023-07-02,topics,33
+241,Ámbito Jurisdiccional del Derecho Tributario y Formación de la Decisión Judicial/XXII PROFINS/05-JUNIO-2023,XXII PROFINS_2023,2023-06-05,2023-07-02,topics,34
+242,Oratoria Forense y Formación de la Decisión Judicial/XXII PROFINS/05-JUNIO-2023,XXII PROFINS_2023,2023-06-05,2023-07-02,topics,34
+243,Diplomado de Especialización de Derechos Humanos de los Pueblos Indígenas/FJ/15-junio-2023,Región Occidente/2023,2023-06-15,2023-09-14,buttons,71
+244,Leyes Penales Especiales y Formación de la Decisión Judicial/XXII PROFINS/03-julio-2023,XXII PROFINS_2023,2023-07-03,2023-07-31,topics,31
+245,Destrezas para la conducción de audiencias virtuales/XXII PROFINS/03-julio-2023,XXII PROFINS_2023,2023-07-03,2023-07-30,topics,31
+246,Programa de Formación Inicial, Especializada en Delitos de Femicidio y otras Formas de Violencia contra la Mujer y Violencia Sexual/Jalapa/Totonicapán/GN/30-junio-2023,Capacitación en Género/2023,2023-06-30,2023-07-31,buttons,57
+247,Programa de Formación del Modelo de Gestión especializada para el Juzgado de Paz. Grupo 2/GN/FJ/17-julio-2023,Capacitación en Género/2023,2023-07-17,2023-09-18,buttons,147
+248,Taller: Oratoria Forense y Manejo de Audiencias/FJ/PAZ/13-julio-2023,Funcionarios Judiciales/2023,2023-07-13,sin_fin,topics,1
+249,Taller: Oratoria Forense y Manejo de Audiencias/FJ/INSTANCIA/13-julio-2023,Funcionarios Judiciales/2023,2023-07-13,2023-08-13,topics,1
+250,Conferencia Derecho Comunitario Centroamericano, Protocolo de Tegucigalpa, Sistema de Integración Centroamericano –SICA-/XXII PROFINS/20-julio-2023,XXII PROFINS_2023,2023-07-20,2023-07-30,topics,31
+251,Curso Derechos Humanos de los Pueblos Indígenas/FJ/AUX/19-julio-2023,Región Occidente/2023,2023-07-19,2023-08-18,topics,26
+252,Declaración de Defensores, el Derecho a Defender Derechos Humanos y la Llibertad de Expresión/XXII PROFINS/22-julio-2022,XXII PROFINS_2023,2023-07-22,2023-07-30,topics,31
+253,Curso: Ortografía y Redacción de Documentos en la Administración Pública/Admin/28-julio-2023/GRUPO 1,Personal Administrativo y Técnico/2023,2023-07-28,2023-08-11,buttons,14
+254,Conducción de Audiencias en la etapa intermedia: Incidencias, Buenas y Malas Prácticas Módulo III/FJ/20-julio-2023,Funcionarios Judiciales/2023,2023-07-20,2023-08-07,topics,33
+255,Programa de Formación de Aprendizaje de Idioma Maya como Segunda Lengua Poqomchi’/OJ/31-julio-2023,Región Oriente/2023,2023-07-31,2023-11-03,buttons,28
+256,Curso Identidad y Derechos Humanos del Pueblo Garífuna y Afrodescendiente/03-agosto-2023,Región Oriente/2023,2023-08-03,2023-09-07,buttons,52
+257,Programa de formación  de aprendizaje de Idioma Maya como segunda lengua  MAM/07-agosto-2023,Región Occidente/2023,2023-08-07,2023-10-30,buttons,24
+258,Curso: Ortografía y Redacción de Documentos en la Administración Pública/03-agosto-2023/GRUPO2,Personal Administrativo y Técnico/2023,2023-08-03,2023-08-17,buttons,15
+259,Curso: Recomendaciones Generales del Comité de Expertas del Mecanismo de Seguimiento de la Convención de Belém Do Pará -Mesecvi-/09-agosto-2023,Capacitación en Género/2023,2023-08-09,2023-08-31,buttons,53
+260,Práctica Judicial Tutelada en Materia Penal/XXII PROFINS/01-agosto-2023,XXII PROFINS_2023,2023-08-08,sin_fin,topics,34
+261,Práctica Judicial Tutelada en Materia Civil, Cuentas y Económico Coactivo/XXII PROFINS/04-sept.-2023,XXII PROFINS_2023,2023-09-04,2023-10-06,topics,34
+262,Práctica Judicial Tutelada en Materia Laboral, Familia y Niñez/XXII PROFINS/04-oct.-2023,XXII PROFINS_2023,2023-10-04,2023-11-04,topics,34
+263,Diplomado de Especialización para Oficiales Intérpretes y Traductores del Organismo Judicial y Red de Intérpretes/01-agosto-2023,Diplomados/2023,2023-08-01,2023-11-07,topics,41
+264,Conducción de Audiencias en Debate: Incidencias, Buenas y Malas Prácticas Módulo IV/FJ/11-agosto-2023,Funcionarios Judiciales/2023,2023-08-11,2023-09-04,buttons,33
+265,FORMADOR DE FORMADORES MÓDULO 4,FORMADORES 2023,2023-08-23,2023-08-23,topics,0
+266,Abraham Williams García Hernández,FORMADORES 2023,2023-08-23,sin_fin,topics,1
+267,Amelia Maria Oliva Guillen,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+268,Aura Esperanza Díaz Barrientos,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+269,Benicia Contreras Calderón,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+270,Carlos Humberto Pacay Poou,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+271,Carlos Joaquin Urzúa Morel,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+272,Carlos Ramiro Contreras Valenzuela,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+273,Carmen Pocon Hernández,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+274,Carmen Maria De Los Angeles Santos Pérez,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+275,Elsa Noemi Falla Alonzo,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+276,Elvia Ester Velásquez Sagastume,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+277,Enma Jeaneth Vásquez,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+278,Gilmar Alexander Cuc Guerrero,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+279,Ingrid Vannesa Cifuentes Arrivillaga,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+280,Ivette Amarilis Joaquín Amaya,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+281,Leonora Elizabeth Cordon Arrivillaga,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+282,Luis Fernando Aroche Arrecis,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+283,Luz Del Carmen Sierra Navarro,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+284,Maria Mercedes Rodríguez Aldana,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+285,Maribel Godoy Aguilar,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+286,Marta Ruth Cortez,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+287,Martha Regina Trujillo Chanquin,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+288,Patricia Elizabeth Gamez Barrera,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+289,Ramiro Stuardo López Galindo,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+290,Rene Otoniel López Girón,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+291,Sandra Marilu Castellanos Lemus,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+292,Santos Sajbochol Gómez,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+293,Sergio Rene Mena Samayoa,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+294,Anabella Esmeralda Cardona Cambara,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+295,Ramiro Contreras,FORMADORES 2023,2023-08-23,2023-08-23,topics,1
+296,Guía de Buenas Prácticas para recibir la declaración de niñas, niños y adolescentes víctimas o testigos de abuso sexual u otros delitos para la protección efectiva de sus derechos en el proceso penal,Capacitación en Género/2023,2023-08-22,2023-10-06,onetopic,52
+297,Programa de Formación Inicial para aspirantes a mediadores del Organismo Judicial/ADMIN/28-agosto-2023,Personal Administrativo y Técnico/2023,2023-09-18,2023-09-30,topics,56
+298,Programa de Formación Inicial para aspirantes a mediadores del Organismo Judicial / GRUPO 2,Personal Administrativo y Técnico/2023,2023-09-18,2023-10-06,topics,41
+299,•,LINEAMIENTOS PARA LA REALIZACIÓN DE LA ENTREVISTA ÚNICA A NIÑOS, NIÑAS Y ADOLESCENTES EN LOS ÓRGANOS JURISDICCIONALES –ASPECTOS PSICOLÓGICOS/22-agosto-2023,Capacitación en Género/2023,2023-08-22,2023-10-06,buttons,52
+300,Inducción para Uso y Manejo de Plataforma/FORMACIÓN INICIAL,XXIII PROFINS 2024,2024-02-20,2024-02-20,topics,21
+301,CARTELERA VIRTUAL/XXIII PROFINS 2024,XXIII PROFINS 2024,2024-02-20,sin_fin,buttons,20
+302,GÉNERO Y VICTIMOLOGÍA/GÉNERO/ASPIRANTES SAI/2024,Capacitación en Género/2024,2024-02-09,sin_fin,multitopic,46
+303,Ámbito Jurisdiccional del Derecho Civil y Procesal Civil y Formación de la Decisión Judicial/XXIII-PROFINS-2024,XXIII PROFINS 2024,2024-02-09,2024-03-19,topics,20
+304,Ámbito Jurisdiccional del Derecho Mercantil y Formación de la Decisión Judicial/XXIII PROFINS/1-marzo-2024,XXIII PROFINS 2024,2024-03-01,2024-03-19,topics,22
+305,Ámbito Jurisdiccional del Juicio de Cuentas y Formación de la Decisión Judicial/XXIII PROFINS-21-feb.-2024,XXIII PROFINS 2024,2024-03-14,2024-03-20,topics,21
+307,Ámbito Jurisdiccional del Derecho Económico Coactivo y Formación de la Decisión Judicial/XXIII PROFINS 01-marzo-2024,XXIII PROFINS 2024,2024-03-08,2024-03-20,topics,22
+308,Formación de la Decisión Judicial,XXIII PROFINS 2024,2024-03-01,sin_fin,topics,20
+309,Curso Función del Control Constitucional /XXIII PROFINS/15-marzo-2024,XXIII PROFINS 2024,2024-03-15,2024-03-19,topics,22
+310,Práctica Judicial Tutelada en materia Civil, Cuentas y Económico Coactivo/ XXIII PROFINS/ 21-marzo-2024,XXIII PROFINS 2024,2024-03-21,2024-04-22,topics,20
+311,Ámbito Jurisdiccional del Derecho Laboral y Formación de la Decisión Judicial/XXIII PROFINS/24-mayo-2024,XXIII PROFINS 2024,2024-04-24,2024-05-12,multitopic,23
+313,Ámbito Jurisdiccional del Derecho de Familia y Formación de la Decisión Judicial/XXIII PROFINS/30-abril-2024,XXIII PROFINS 2024,2024-04-30,2024-05-14,topics,21
+314,Ámbito Jurisdiccional del Derecho de Niñez y Adolescencia en Protección y Formación de la Decisión Judicial/1-mayo-2024,XXIII PROFINS 2024,2024-05-01,2024-05-15,topics,21
+315,Ética, Bioética, Transparencia y Lucha contra la Corrupción, y Formación de la Decisión Judicial/XXIII PROFINS/03-MAYO-2024,XXIII PROFINS 2024,2024-05-03,2024-05-21,topics,22
+316,Taller: Destrezas para la Conducción de Audiencias Virtuales/XXIII PROFINS-06-mayo-202,XXIII PROFINS 2024,2024-05-06,2024-05-26,topics,21
+317,Programa de Formación Aprendizaje del Idioma Maya como segunda lengua, Poqomchi' Fase II /CHQ-13-05-2024,Región Oriente/2024,2024-05-13,2024-06-03,topics,23
+318,Aplicación Jurisdiccional de los Derechos Humanos y Formación de la Decisión Judicial/XXIII PROFINS/8-mayo-2024,XXIII PROFINS 2024,2024-05-08,2024-05-19,topics,21
+319,Programa de Formación Curso Gramática del idioma Q’eqchi’/14-junio-2024,Región Oriente/2024,2024-05-14,2024-06-04,multitopic,33
+320,Programa de Formación Curso de Gramática idioma Maya K’iche’/QTGO/14/mayo-2024,Región Occidente/2024,2024-05-14,2024-06-07,multitopic,34
+321,Programa de Formación Aprendizaje del idioma Maya como L2, Kaqchikel fase I/13-mayo-2024,Región Occidente/2024,2024-05-13,2024-08-29,multitopic,44
+322,Taller Manejo del estrés laboral/XXIII PROFINS/15-mayo-2024,XXIII PROFINS 2024,2024-05-15,2024-05-22,topics,20
+323,Diplomado de Especialización de Derechos Humanos de los Pueblos Indígenas/FJ/13-junio-2024,Región Occidente/2024,2024-06-13,2024-08-30,buttons,59
+324,FORMADOR DE FORMADORES,Miscelánea,2024-06-06,sin_fin,topics,0
+325,Práctica Judicial Tutelada en materia Laboral, Familia y Niñez/XXIII PROFINS,XXIII PROFINS 2024,2024-05-23,2024-06-25,topics,23
+326,Ámbito Jurisdiccional del Derecho Penal y Procesal Penal y Formación de la Decisión Judicial/XXIII PROFINS/21-jun-2024,XXIII PROFINS 2024,2024-06-21,2024-07-12,topics,22
+327,Ámbito Jurisdiccional de Femicidio y otras formas de Violencia contra la Mujer y Formación de la Decisión Judicial/XXIII PROFINS/04-julio-2024,XXIII PROFINS 2024,2024-07-04,2024-07-18,topics,24
+328,Ámbito Jurisdiccional del Derecho de Adolescentes en Conflicto con la Ley Penal y Formación de la Decisión Judicial/XXIII-PROFINS/9-julio-2024,XXIII PROFINS 2024,2024-07-09,2024-07-23,topics,22
+329,Aplicación Jurisdiccional del Derecho Ambiental y el Patrimonio Cultural y Formación de la Decisión Judicial/XIII PROFINS/19-julio-2024,XXIII PROFINS 2024,2024-07-19,2024-08-02,topics,22
+330,Proceso de Ejecución Penal y Formación de la Decisión Judicial/XXIII PROFINS/11-julio-2024,XXIII PROFINS 2024,2024-07-12,2024-07-26,topics,21
+331,Ámbito Jurisdiccional de Aplicación de la Ley contra la Violencia Sexual, Explotación, Trata de Personas y Formación de la Decisión Judicial/XXIII PROFINS/15-julio-2024,XXIII PROFINS 2024,2024-07-16,2024-07-30,topics,20
+332,Programa de Formación Aprendizaje del idioma Maya como L2, Mam fase I/FJ/AUX/QTGO/23-julio-2024,Región Occidente/2024,2024-07-23,2024-10-29,buttons,35
+333,Diplomado de Especialización en Interpretación Judicial/ESP/03-julio-2024,Especialización/2024,2024-07-03,2024-11-06,buttons,64
+334,Programa de Enseñanza de Idioma Maya como Segunda Lengua, Q’eqchi Fase I/26-julio-2024,Región Oriente/2024,2024-07-26,2024-10-28,multitopic,31
+335,Ámbito Jurisdiccional del Derecho Tributario y Formación de la Decisión Judicial/24-julio-2024,XXIII PROFINS 2024,2024-07-23,2024-08-04,topics,23
+336,Taller Leyes Penales Especiales y Formación de la Decisión Judicial/XXIII PROFINS/23-julio-2024,XXIII PROFINS 2024,2024-07-23,2024-08-05,topics,25
+337,Taller Métodos Alternos de Resolución de Conflictos y Formación de la Decisión Judicial/XXIII PROFINS/06-agosto-2024,XXIII PROFINS 2024,2024-08-06,2024-08-14,topics,23
+338,Multiculturalidad y Derechos Humanos de los Pueblos Indígenas y Formación de la Decisión Judicial/05-agosto-2024,XXIII PROFINS 2024,2024-08-05,sin_fin,topics,21
+339,Curso Ortografía, redacción y lectura rápida/XXIII PROFINS/07-agosto-2024,XXIII PROFINS 2024,2024-08-07,sin_fin,topics,20
+340,Programa: Especialización en Materia de Niñez y Adolescencia en Protección y Justicia Penal Juvenil, Módulo IV/FJ/2025,Funcionarios Judiciales/2025,2025-04-07,sin_fin,multitopic,340
+341,II Cohorte Curso: Género y Victimología/GEN/07-oct.-2024,Región Occidente/2024,2024-10-07,2024-11-15,multitopic,60
+342,Práctica Judicial Tutelada en Materia Penal Ordinaria y Materia Penal Especializada / XXIII PROFINS/03-oct-2024,XXIII PROFINS 2024,2024-10-04,2024-10-19,topics,21
+343,Curso especializado para la Justicia Intercultural: Identidad y Derechos Humanos del Pueblo Garífuna y Afrodescendientes en Guatemala/FJ/AUX/ADMIN/17-oct-2024,Región Oriente/2024,2024-10-17,2024-11-06,multitopic,99
+344,Programa: Especialización en Materia de Niñez y Adolescencia en Protección y Justicia Penal Juvenil, Módulo V/FJ/2025,Funcionarios Judiciales/2025,2025-02-25,sin_fin,onetopic,311
+345,Género y Victimología/Género/Aspirantes SAI 2025,Capacitación en Género/2025,2025-02-17,2025-02-23,multitopic,66
+346,Inducción uso y manejo de Plataforma Moodle,XXIV PROFINS 2025,2025-06-03,2025-06-03,multitopic,17
+347,Curso de Backend /ADMIN/GIT/2025,Personal Administrativo y Técnico/2025,2025-03-18,2025-04-10,topics,6
+348,Diplomado en Trabajo Social Forense y Elaboración de Peritaje Judicial/ESP/06/03/2025,Especialización/2025,2025-03-06,2025-05-22,topics,207
+349,Curso: Fronted/ADMIN/22-abril-2025,Personal Administrativo y Técnico/2025,2025-04-22,2025-05-15,topics,7
+352,Programa de Formación Aprendizaje del idioma Maya como L2, MAM FASE I/QTGO/FJ/AUX/5-mayo-2025,Sede Quetzaltenango/2025,2025-05-05,2025-08-11,buttons,48
+353,Programa de Formación Aprendizaje de Idioma Maya como Segunda Lengua, FASE I Q’EQCHI’/CHQ/FJ/AUX/5-mayo-2025,Sede Chiquimula/2025,2025-04-10,2026-04-10,multitopic,53
+354,Programa de Formación Curso de Gramática idioma Maya Q'anjob'al/QTGO/Of. Interpretes/6-mayo-2025,Sede Quetzaltenango/2025,2025-05-06,2025-08-12,multitopic,12
+355,Programa de Formación Curso de Gramática idioma Maya Kaqchikel/QTGO/Of. Interpretes/7-mayo-2025,Sede Quetzaltenango/2025,2025-05-07,2025-08-13,multitopic,18
+356,"Género y Victimología" /GEN/AUX/(IV Cohorte/2025) / 12-mayo-2025 ,Capacitación en Género/2025,2025-05-12,2025-07-06,multitopic,200
+357,Programa de Formación Aprendizaje del idioma Maya como L2, K'ICHE' fase I/FJ/QTGO/AUX/20-mayo-2025,Sede Quetzaltenango/2025,2025-05-20,2025-08-26,buttons,55
+358,Curso Introductorio de Lingüística Aplicado a Idiomas Mayas/CHQ/Intérpretes/8-mayo-2025,Sede Chiquimula/2025,2025-05-08,2025-08-14,multitopic,46
+359,Programa de Formación de Enseñanza de Idioma Maya como Segunda Lengua, Kaqchikel Fase I/ACT. EXTR/27/05/2025,Actividades Extraordinarias/2025,2025-05-27,2025-05-31,multitopic,54
+360,Programa de Actualización para Funcionarios Judiciales en Materia Civil, Familia, Niñez, Adolescencia y Contencioso Administrativo/FJ/05-jun-2025,Funcionarios Judiciales/2025,2025-06-12,2025-09-18,multitopic,538
+361,Diplomado de Especialización en Derechos Humanos de los Pueblos Indígenas/QTGO/29-mayo-2025,Sede Quetzaltenango/2025,2025-05-29,2025-09-30,buttons,103
+362,copía curso formato fc,Miscelánea,2025-05-21,sin_fin,onetopic,0
+363,Capacitación uso de PLATAFORMA MOODLE / DOCENTE/FF/XXIV PROFINS 2025,Miscelánea,2025-05-29,2025-05-29,multitopic,14
+364,Aplicación Jurisdiccional de los Derechos Humanos/XXIV PROFINS/20 junio-2025,Primer Ciclo/XXIV PROFINS 2025,2025-06-20,2025-07-06,multitopic,17
+365,Formación de la Decisión Judicial/XXIV PROFINS/04-junio-2025,Primer Ciclo/XXIV PROFINS 2025,2025-06-04,2025-06-19,multitopic,20
+366,Procesos Constitucionales y Control de Constitucionalidad/XXIV PROFINS/16-junio-2025,Primer Ciclo/XXIV PROFINS 2025,2025-06-16,2025-07-01,multitopic,19
+367,Ámbito Jurisdiccional del Derecho Civil y Procesal Civil/XXIV PROFINS-junio-2025,Primer Ciclo/XXIV PROFINS 2025,2025-05-29,sin_fin,multitopic,17
+368,Ámbito Jurisdiccional del Derecho Mercantil/XXIV PROFINS/junio-2025,Primer Ciclo/XXIV PROFINS 2025,2025-05-29,sin_fin,multitopic,19
+369,Ámbito Jurisdiccional del Juicio de Cuentas/XXIV PROFINS-junio 2025,Primer Ciclo/XXIV PROFINS 2025,2025-05-28,sin_fin,multitopic,17
+370,Ámbito Jurisdiccional del Derecho Económico Coactivo/XXIV PROFINS/junio-2025,Primer Ciclo/XXIV PROFINS 2025,2025-05-29,sin_fin,multitopic,18
+372,Cartelera Virtual / XXIV PROFINS 2025,XXIV PROFINS 2025,2025-05-29,sin_fin,multitopic,16
+373,Ética, Bioética, Transparencia y Lucha contra la Corrupción/XXIV PROFINS/10-junio-2025,Primer Ciclo/XXIV PROFINS 2025,2025-05-29,sin_fin,topics,17
+374,Programa Jusiticia con Bienestar / juzgados de niñez y adolescencia / 2025,Actividades Mixtas/2025,2025-06-14,sin_fin,topics,5
+375,Práctica Judicial Tutelada en Materia Civil / XXIV PROFINS 2025,Primer Ciclo/XXIV PROFINS 2025,2025-07-17,sin_fin,topics,16
+376,Programa de formación inicial para aspirantes a Mediadores del Organismo Judicial a nivel Nacional / Promoción XXIII/Admin/18-agosto-2025,Personal Administrativo y Técnico/2025,2025-08-18,2025-09-12,topics,62
+377,Ámbito Jurisdiccional del Derecho Laboral /XXIV PROFINS/ 01-sept.-2025,Segundo Ciclo/XXIV PROFINS 2025,2025-09-01,2025-09-22,multitopic,21
+379,Ámbito Jurisdiccional del Derecho de Familia /XXIV PROFINS/ 09-sept.-2025,Segundo Ciclo/XXIV PROFINS 2025,2025-09-09,2025-09-30,multitopic,20
+380,Ámbito Jurisdiccional del Derecho de Niñez y Adolescencia en Protección /XXIV PROFINS/ 17-sept.-2025,Segundo Ciclo/XXIV PROFINS 2025,2025-09-17,2025-10-18,multitopic,18
+381,Taller: Destrezas para la Conducción de Audiencias Virtuales /XXIV PROFINS/ 24-sept.-2025,Segundo Ciclo/XXIV PROFINS 2025,2025-09-24,2025-10-15,multitopic,18
+382,Género y Victimología / V cohorte / sept.2025,Capacitación en Género/2025,2025-09-22,2025-11-02,multitopic,78
+383,Diplomado de Especialización “Derechos Humanos de los Pueblos Indígenas”/3-sept-2025,Especialización/2025,2025-09-03,2025-11-26,multitopic,45
+384,Módulo XIII | Ámbito Jurisdiccional de Femicidio y otras formas de Violencia contra la Mujer/XXVI PROFINS-2025 /03-Dic-2025,Tercer Ciclo/XXIV PROFINS 2025,2025-12-03,2025-12-20,multitopic,24
+385,Práctica Judicial Tutelada en materia Laboral, Familia y Niñez/XXIV PROFINS-2025,Segundo Ciclo/XXIV PROFINS 2025,2025-10-01,2025-11-11,topics,16
+386,Programa: Especialización en Materia de Niñez y Adolescentes en Protección y Justicia Penal Juvenil, Módulo I/FJ/22-set-2021,Funcionarios Judiciales/2025,2020-09-22,sin_fin,topics,1
+387,Abordaje Jurisdiccional del Proceso Penal y Conducción de Audiencias en Materia Penal / XXIV PROFINS-2025/17 Nov-2025,Tercer Ciclo/XXIV PROFINS 2025,2025-11-17,2025-12-17,multitopic,24
+388,Ámbito Jurisdiccional del Derecho de Adolescentes en Conflicto con la Ley Penal / XXIV PROFINS-2025/08-Dic-2025,Tercer Ciclo/XXIV PROFINS 2025,2025-12-08,2025-12-30,multitopic,18
+389,Proceso de Ejecución Penal/XXIV PROFINS 2025/16-Ene-2026,Tercer Ciclo/XXIV PROFINS 2025,2026-01-16,2026-02-04,multitopic,18
+390,Ámbito Jurisdiccional de Aplicación de la Ley contra la Violencia Sexual, Explotación y Trata de Personas/XXIV PROFINS-2025/10-Dic-2025,Tercer Ciclo/XXIV PROFINS 2025,2025-12-10,2026-01-05,multitopic,17
+391,Aplicación Jurisdiccional del Derecho Ambiental y el Patrimonio Cultural/XXIV PROFINS-2025/21-Ene-2025,Tercer Ciclo/XXIV PROFINS 2025,2025-11-11,sin_fin,multitopic,20
+392,Ámbito Jurisdiccional del Derecho Penal Tributario/XXIV PROFINS-2025/09-Ene-2025,Tercer Ciclo/XXIV PROFINS 2025,2026-01-09,2026-01-28,multitopic,20
+393,Leyes Penales Especiales/XXIV PROFINS-2025/17-Dic-2025,Tercer Ciclo/XXIV PROFINS 2025,2025-12-17,2026-01-24,multitopic,19
+394,Multiculturalidad y Derechos Humanos de los Pueblos Indígenas/XXIV PROFINS-2025/14-Ene-2025,Tercer Ciclo/XXIV PROFINS 2025,2026-01-14,2026-01-30,multitopic,17
+395,Género y Victimología VI Cohorte/08-dic-2025,Capacitación en Género/2025,2025-12-08,sin_fin,multitopic,68

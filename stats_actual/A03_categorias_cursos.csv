@@ -1,0 +1,71 @@
+categoria_id,categoria_nombre,profundidad,categoria_padre,cursos_directos,cursos_reales,orden
+1,Miscelánea,1,RaÃ­z,5,5,10000
+40,FORMADORES 2023,2,Miscelánea,32,32,20000
+57,CAPACITACIÓN USO DE PLATAFORMA/PARTICIPANTE,2,Miscelánea,1,1,30000
+58,CAPACITACIÓN USO DE PLATAFORMA/DOCENTE,2,Miscelánea,1,1,40000
+59,Capacitaciones/2018,1,RaÃ­z,1,1,50000
+5,Capacitaciones/2022,1,RaÃ­z,0,0,60000
+7,Formación Inicial/2022,2,Capacitaciones/2022,0,0,70000
+27,PROFI / PAZ / 2022,3,Formación Inicial/2022,0,0,80000
+9,XVII PROFI 2021/2022,4,PROFI / PAZ / 2022,0,0,90000
+17,XVII PROFI /CENTRAL/ 2021-2022,5,XVII PROFI 2021/2022,22,22,100000
+18,XVII PROFI /QUETZALTENANGO/ 2021-2022,5,XVII PROFI 2021/2022,17,17,110000
+19,XVII PROFI /CHIQUIMULA/ 2021-2022,5,XVII PROFI 2021/2022,17,17,120000
+28,PROFINS / INSTANCIA / 2022,3,Formación Inicial/2022,0,0,130000
+20,XIX PROFINS 2021-2022,4,PROFINS / INSTANCIA / 2022,4,4,140000
+25,XX PROFINS_2022,4,PROFINS / INSTANCIA / 2022,27,27,150000
+29,XXI PROFINS_2022,4,PROFINS / INSTANCIA / 2022,26,26,160000
+6,Formación Continua/2022,2,Capacitaciones/2022,1,1,170000
+21,Región Central/2022,3,Formación Continua/2022,0,0,180000
+12,Administrativo y Técnico/2022,4,Región Central/2022,4,4,190000
+10,Auxiliares Judiciales/2022,4,Región Central/2022,3,3,200000
+11,Capacitación en Género/2022,4,Región Central/2022,14,14,210000
+13,Funcionarios Judiciales/2022,4,Región Central/2022,13,13,220000
+22,Región Occidente/2022,3,Formación Continua/2022,8,8,230000
+23,Región Oriente/2022,3,Formación Continua/2022,7,7,240000
+26,Cursos Mixtos_2022,3,Formación Continua/2022,4,4,250000
+8,Especialización/2022,2,Capacitaciones/2022,0,0,260000
+14,Diplomados/2022,3,Especialización/2022,0,0,270000
+16,Doctorados/2022,3,Especialización/2022,0,0,280000
+15,Maestrías/2022,3,Especialización/2022,0,0,290000
+30,Capacitaciones/2023,1,RaÃ­z,0,0,300000
+31,Formacion Inicial/2023,2,Capacitaciones/2023,0,0,310000
+34,XXII PROFINS_2023,3,Formacion Inicial/2023,32,32,320000
+32,Formación Continua/2023,2,Capacitaciones/2023,0,0,330000
+36,Región Central/2023,3,Formación Continua/2023,0,0,340000
+37,Capacitación en Género/2023,4,Región Central/2023,6,6,350000
+39,Funcionarios Judiciales/2023,4,Región Central/2023,6,6,360000
+41,Personal Administrativo y Técnico/2023,4,Región Central/2023,4,4,370000
+43,Auxiliares Judiciales/2023,4,Región Central/2023,0,0,380000
+35,Región Occidente/2023,3,Formación Continua/2023,6,6,390000
+38,Región Oriente/2023,3,Formación Continua/2023,3,3,400000
+33,Especialización/2023,2,Capacitaciones/2023,0,0,410000
+42,Diplomados/2023,3,Especialización/2023,1,1,420000
+45,Capacitaciones/2024,1,RaÃ­z,0,0,430000
+46,Formación Continua/2024,2,Capacitaciones/2024,0,0,440000
+49,Región Central/2024,3,Formación Continua/2024,0,0,450000
+56,Auxiliares Judiciales/2024,4,Región Central/2024,0,0,460000
+53,Capacitación en Género/2024,4,Región Central/2024,1,1,470000
+54,Funcionarios Judiciales/2024,4,Región Central/2024,0,0,480000
+55,Personal Administrativo y Técnico/2024,4,Región Central/2024,0,0,490000
+50,Región Occidente/2024,3,Formación Continua/2024,5,5,500000
+51,Región Oriente/2024,3,Formación Continua/2024,4,4,510000
+47,Formación Inicial/2024,2,Capacitaciones/2024,0,0,520000
+52,XXIII PROFINS 2024,3,Formación Inicial/2024,29,29,530000
+48,Especialización/2024,2,Capacitaciones/2024,1,1,540000
+61,Capacitaciones/2025,1,RaÃ­z,0,0,550000
+62,Formación Continua/2025,2,Capacitaciones/2025,0,0,560000
+63,Sede Central/2025,3,Formación Continua/2025,0,0,570000
+64,Funcionarios Judiciales/2025,4,Sede Central/2025,4,4,580000
+65,Capacitación en Género/2025,4,Sede Central/2025,4,4,590000
+68,Personal Administrativo y Técnico/2025,4,Sede Central/2025,3,3,600000
+72,Actividades Extraordinarias/2025,4,Sede Central/2025,1,1,610000
+73,Actividades Mixtas/2025,4,Sede Central/2025,1,1,620000
+70,Sede Quetzaltenango/2025,3,Formación Continua/2025,5,5,630000
+71,Sede Chiquimula/2025,3,Formación Continua/2025,2,2,640000
+66,Formación Inicial/2025,2,Capacitaciones/2025,0,0,650000
+67,XXIV PROFINS 2025,3,Formación Inicial/2025,2,2,660000
+74,Primer Ciclo/XXIV PROFINS 2025,4,XXIV PROFINS 2025,9,9,670000
+75,Segundo Ciclo/XXIV PROFINS 2025,4,XXIV PROFINS 2025,5,5,680000
+76,Tercer Ciclo/XXIV PROFINS 2025,4,XXIV PROFINS 2025,9,9,690000
+69,Especialización/2025,2,Capacitaciones/2025,2,2,700000
